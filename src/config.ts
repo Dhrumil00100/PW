@@ -130,7 +130,7 @@ export const config = {
         phone: "+91 99099 41547",
         location: "Ahmedabad, Gujarat, India",
         github: "https://github.com/Dhrumil00100",
-        linkedin: "https://www.linkedin.com/in/dhrumil-solanki-321587375",
+        linkedin: "https://www.linkedin.com/in/dhrumilsolanki-dev",
         resume: "/resume.pdf"
     },
     skills: {
