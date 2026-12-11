@@ -29,7 +29,7 @@ const MyWorks = () => {
     { id: "Other", label: "IoT & Other" }
   ];
 
-  const featuredTitles = ["BOIP", "CHRONA", "KULT SALON", "VoteChain", "GameKroy"];
+  const featuredTitles = ["BOIP", "CHRONA", "KULT SALON", "VoteChain"];
 
   // Category mapping function matching logic
   const matchesFilter = (projectCategory: string, filter: string): boolean => {

@@ -99,15 +99,6 @@ export const config = {
         },
         {
             id: 6,
-            title: "GameKroy",
-            category: "Full Stack",
-            technologies: "React, Node.js, MongoDB, Express, Stripe, TailwindCSS",
-            image: "/images/gamekroy.png",
-            github: "https://github.com/Dhrumil00100",
-            description: "A full-featured e-commerce platform for gaming products. Includes user authentication, product catalog, shopping cart, secure payments, order tracking, and admin dashboard."
-        },
-        {
-            id: 7,
             title: "Floodhub",
             category: "AI / ML",
             technologies: "Python, TensorFlow, Pandas, React, FastAPI, GIS",
@@ -116,7 +107,7 @@ export const config = {
             description: "A flood prediction model specifically designed for Bangladesh's river systems. Analyzes weather patterns, water levels, and historical data to provide accurate flood forecasts and alerts."
         },
         {
-            id: 8,
+            id: 7,
             title: "Portfolio Website",
             category: "Full Stack",
             technologies: "React, TypeScript, GSAP, Vite, CSS",

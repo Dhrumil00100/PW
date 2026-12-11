@@ -1,0 +1,439 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dhrumil Solanki - Internship Resume</title>
+  <style>
+    @page {
+      size: A4;
+      margin: 12mm 15mm;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      color: #1e293b;
+      background: #ffffff;
+      line-height: 1.44;
+      font-size: 9.4pt;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: #6d28d9;
+      text-decoration: none;
+      font-weight: 500;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    .page {
+      width: 100%;
+      min-height: 270mm;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .content-wrap {
+      flex: 1;
+    }
+
+    /* HEADER */
+    .header {
+      border-bottom: 2.5px solid #7c3aed;
+      padding-bottom: 10px;
+      margin-bottom: 13px;
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-end;
+    }
+
+    .header-left h1 {
+      font-size: 23pt;
+      font-weight: 800;
+      color: #0f172a;
+      letter-spacing: -0.4px;
+      line-height: 1.1;
+      margin-bottom: 4px;
+    }
+
+    .header-left .subtitle {
+      font-size: 10pt;
+      font-weight: 700;
+      color: #7c3aed;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+    }
+
+    .contact-info {
+      text-align: right;
+      font-size: 8.6pt;
+      color: #475569;
+      line-height: 1.58;
+    }
+
+    .contact-info .item {
+      display: inline-block;
+      margin-left: 7px;
+    }
+
+    .contact-info a {
+      color: #1e293b;
+      font-weight: 500;
+    }
+
+    .contact-info a:hover {
+      color: #7c3aed;
+    }
+
+    /* SECTION STYLES */
+    .section {
+      margin-bottom: 13px;
+    }
+
+    .section-title {
+      font-size: 10pt;
+      font-weight: 700;
+      color: #0f172a;
+      text-transform: uppercase;
+      letter-spacing: 0.8px;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 3px;
+      margin-bottom: 7px;
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+
+    .section-title::before {
+      content: "";
+      display: inline-block;
+      width: 4px;
+      height: 10pt;
+      background: #7c3aed;
+      border-radius: 2px;
+    }
+
+    /* SUMMARY */
+    .summary-text {
+      color: #334155;
+      font-size: 9.1pt;
+      line-height: 1.5;
+    }
+
+    /* EDUCATION */
+    .timeline-item {
+      margin-bottom: 4px;
+    }
+
+    .timeline-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 2px;
+    }
+
+    .timeline-title {
+      font-size: 9.8pt;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .timeline-org {
+      font-size: 9pt;
+      font-weight: 600;
+      color: #475569;
+    }
+
+    .timeline-date {
+      font-size: 8.4pt;
+      color: #64748b;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .timeline-desc {
+      color: #334155;
+      font-size: 8.8pt;
+      line-height: 1.45;
+    }
+
+    /* SKILLS */
+    .skills-grid {
+      display: flex;
+      flex-direction: column;
+      gap: 4.5px;
+      font-size: 8.9pt;
+    }
+
+    .skill-row {
+      display: grid;
+      grid-template-columns: 145px 1fr;
+      align-items: baseline;
+    }
+
+    .skill-cat {
+      font-weight: 700;
+      color: #0f172a;
+      font-size: 8.9pt;
+    }
+
+    .skill-items {
+      color: #334155;
+      line-height: 1.42;
+    }
+
+    /* PROJECTS */
+    .project-item {
+      margin-bottom: 10px;
+      break-inside: avoid;
+    }
+
+    .project-header {
+      display: flex;
+      justify-content: space-between;
+      align-items: baseline;
+      margin-bottom: 2px;
+    }
+
+    .project-title-group {
+      display: flex;
+      align-items: baseline;
+      gap: 7px;
+      flex-wrap: wrap;
+    }
+
+    .project-title {
+      font-size: 9.8pt;
+      font-weight: 700;
+      color: #0f172a;
+    }
+
+    .project-tag {
+      font-size: 7.6pt;
+      font-weight: 600;
+      color: #6d28d9;
+      background: #ede9fe;
+      padding: 1px 6.5px;
+      border-radius: 999px;
+    }
+
+    .project-date {
+      font-size: 8.3pt;
+      color: #64748b;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+
+    .project-tech {
+      font-size: 8.3pt;
+      color: #64748b;
+      font-weight: 500;
+      margin-bottom: 3px;
+    }
+
+    .project-tech strong {
+      color: #334155;
+      font-weight: 600;
+    }
+
+    .project-bullets {
+      list-style-type: disc;
+      padding-left: 16px;
+      color: #334155;
+      font-size: 8.8pt;
+    }
+
+    .project-bullets li {
+      margin-bottom: 2.5px;
+      line-height: 1.42;
+    }
+
+    /* STRENGTHS */
+    .plain-bullets {
+      list-style-type: disc;
+      padding-left: 16px;
+      color: #334155;
+      font-size: 8.8pt;
+    }
+
+    .plain-bullets li {
+      margin-bottom: 3px;
+      line-height: 1.42;
+    }
+
+    /* FOOTER */
+    .cv-footer {
+      border-top: 1px solid #e2e8f0;
+      padding-top: 6px;
+      margin-top: 8px;
+      display: flex;
+      justify-content: space-between;
+      font-size: 7.8pt;
+      color: #94a3b8;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="page">
+    <div class="content-wrap">
+      <!-- HEADER -->
+      <header class="header">
+        <div class="header-left">
+          <h1>Dhrumil Solanki</h1>
+          <div class="subtitle">Software &amp; AI Developer Intern</div>
+        </div>
+        <div class="contact-info">
+          <div>
+            <span class="item">Ahmedabad, Gujarat, India</span>
+            <span class="item">|</span>
+            <span class="item"><a href="tel:+919909941547">+91 99099 41547</a></span>
+          </div>
+          <div>
+            <span class="item"><a href="mailto:dhrumilsolanki100@gmail.com">dhrumilsolanki100@gmail.com</a></span>
+          </div>
+          <div>
+            <span class="item"><a href="https://dhrumilsolanki.is-a.dev/" target="_blank">dhrumilsolanki.is-a.dev</a></span>
+            <span class="item">|</span>
+            <span class="item"><a href="https://github.com/Dhrumil00100" target="_blank">github.com/Dhrumil00100</a></span>
+          </div>
+          <div>
+            <span class="item"><a href="https://www.linkedin.com/in/dhrumilsolanki-dev" target="_blank">linkedin.com/in/dhrumilsolanki-dev</a></span>
+          </div>
+        </div>
+      </header>
+
+      <!-- CAREER OBJECTIVE -->
+      <section class="section">
+        <h2 class="section-title">Career Objective</h2>
+        <p class="summary-text">
+          Final-year <strong>Diploma in Information Technology</strong> student at <strong>R.C. Technical Institute</strong> seeking an <strong>Internship / Entry-Level Developer</strong> opportunity in Full-Stack Web Development or AI/ML. Strong foundation in programming, databases, and modern web frameworks (<strong>Python, React, Next.js, FastAPI, Node.js</strong>). Eager to contribute to real-world engineering teams, learn best practices from mentors, and grow through hands-on product development.
+        </p>
+      </section>
+
+      <!-- EDUCATION -->
+      <section class="section">
+        <h2 class="section-title">Education</h2>
+        <div class="timeline-item">
+          <div class="timeline-header">
+            <div>
+              <span class="timeline-title">Diploma in Information Technology</span>
+              <span class="timeline-org"> — R.C. Technical Institute, Ahmedabad</span>
+            </div>
+            <span class="timeline-date">Final Year (Ongoing)</span>
+          </div>
+          <p class="timeline-desc">
+            <strong>Relevant Coursework:</strong> Data Structures &amp; Algorithms, Object-Oriented Programming, Database Management Systems (DBMS), Web Development, Computer Networks, and Software Engineering.
+          </p>
+        </div>
+      </section>
+
+      <!-- TECHNICAL SKILLS -->
+      <section class="section">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-row">
+            <div class="skill-cat">Languages:</div>
+            <div class="skill-items">Python, JavaScript (ES6+), TypeScript, HTML5, CSS3, SQL</div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-cat">Frontend:</div>
+            <div class="skill-items">React.js, Next.js, Tailwind CSS, Bootstrap 5, Responsive Web Design</div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-cat">Backend &amp; APIs:</div>
+            <div class="skill-items">FastAPI, Node.js, Express.js, REST APIs</div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-cat">Databases:</div>
+            <div class="skill-items">PostgreSQL, MongoDB, Neo4j (Graph DB), Redis</div>
+          </div>
+          <div class="skill-row">
+            <div class="skill-cat">AI &amp; Developer Tools:</div>
+            <div class="skill-items">OpenAI API, LLM Basics, Vector Search (pgvector), Git, GitHub, Docker, VS Code</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- PROJECTS -->
+      <section class="section">
+        <h2 class="section-title">Academic &amp; Personal Projects</h2>
+
+        <!-- BOIP -->
+        <div class="project-item">
+          <div class="project-header">
+            <div class="project-title-group">
+              <span class="project-title">BOIP — Business Workspace &amp; AI Assistant</span>
+              <span class="project-tag">Full-Stack / AI</span>
+            </div>
+            <span class="project-date">2026</span>
+          </div>
+          <div class="project-tech"><strong>Tech Stack:</strong> Next.js, FastAPI, PostgreSQL, pgvector, Neo4j, Docker &nbsp;|&nbsp; <a href="https://github.com/Dhrumil00100/BOIP" target="_blank">github.com/Dhrumil00100/BOIP</a></div>
+          <ul class="project-bullets">
+            <li>Built a web application to organize business documents and workflows in a single workspace using <strong>Next.js</strong> and <strong>FastAPI</strong>.</li>
+            <li>Implemented semantic document search with <strong>PostgreSQL (pgvector)</strong> and containerized the local development stack using <strong>Docker</strong>.</li>
+          </ul>
+        </div>
+
+        <!-- CHRONA -->
+        <div class="project-item">
+          <div class="project-header">
+            <div class="project-title-group">
+              <span class="project-title">CHRONA — Personal Knowledge Tracker</span>
+              <span class="project-tag">React / AI</span>
+            </div>
+            <span class="project-date">2026</span>
+          </div>
+          <div class="project-tech"><strong>Tech Stack:</strong> React, Python, FastAPI, Neo4j, Tailwind CSS, OpenAI API &nbsp;|&nbsp; <a href="https://github.com/Dhrumil00100/CHRONA" target="_blank">github.com/Dhrumil00100/CHRONA</a></div>
+          <ul class="project-bullets">
+            <li>Developed a personal context app that connects notes, events, and documents using a <strong>Neo4j</strong> graph database and <strong>FastAPI</strong> backend.</li>
+            <li>Integrated <strong>OpenAI API</strong> for natural-language search and built a responsive user interface with <strong>React</strong> and <strong>Tailwind CSS</strong>.</li>
+          </ul>
+        </div>
+
+        <!-- PORTFOLIO -->
+        <div class="project-item">
+          <div class="project-header">
+            <div class="project-title-group">
+              <span class="project-title">Interactive Developer Portfolio Website</span>
+              <span class="project-tag">Frontend / Web</span>
+            </div>
+            <span class="project-date">2026</span>
+          </div>
+          <div class="project-tech"><strong>Tech Stack:</strong> React, TypeScript, Vite, GSAP, Three.js, CSS &nbsp;|&nbsp; <a href="https://github.com/Dhrumil00100/PW" target="_blank">github.com/Dhrumil00100/PW</a></div>
+          <ul class="project-bullets">
+            <li>Designed and deployed a responsive personal portfolio website (<a href="https://dhrumilsolanki.is-a.dev/" target="_blank">dhrumilsolanki.is-a.dev</a>) using <strong>React</strong> and <strong>TypeScript</strong>.</li>
+            <li>Implemented smooth scroll animations with <strong>GSAP</strong>, interactive 3D visuals, and SEO metadata for clean cross-device performance.</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- STRENGTHS & AVAILABILITY -->
+      <section class="section">
+        <h2 class="section-title">Key Strengths &amp; Availability</h2>
+        <ul class="plain-bullets">
+          <li><strong>Hands-On Learner (2026 – Present):</strong> Actively building full-stack and AI projects to bridge college coursework with practical software development.</li>
+          <li><strong>Core Strengths:</strong> Clean coding habits, debugging &amp; problem-solving mindset, Git/GitHub collaboration, and quick adaptability to new tools.</li>
+          <li><strong>Availability:</strong> Available for on-site, hybrid, or remote internships in Ahmedabad or remotely.</li>
+        </ul>
+      </section>
+    </div>
+
+    <!-- FOOTER -->
+    <div class="cv-footer">
+      <span>Dhrumil Solanki — Internship Resume</span>
+      <span>dhrumilsolanki.is-a.dev</span>
+    </div>
+  </div>
+
+</body>
+</html>
