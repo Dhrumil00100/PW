@@ -1,4 +1,14 @@
 {
+  "rewrites": [
+    {
+      "source": "/myworks",
+      "destination": "/index.html"
+    },
+    {
+      "source": "/myworks/",
+      "destination": "/index.html"
+    }
+  ],
   "redirects": [
     {
       "source": "/:path*",
