@@ -1,7 +1,7 @@
 import { useEffect, useRef } from "react";
 import "./styles/Career.css";
 import { config } from "../config";
-import { LuGraduationCap, LuCode, LuBot, LuRocket, LuGlobe } from "react-icons/lu";
+import { LuGraduationCap, LuCode, LuBot, LuRocket, LuGlobe, LuAward, LuBriefcase } from "react-icons/lu";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 
@@ -23,67 +23,58 @@ const Career = () => {
   const containerRef = useRef<HTMLDivElement>(null);
 
   useEffect(() => {
-    // Scroll progress for the timeline line
-    const handleScroll = () => {
+    // Scroll progress for the timeline line (rAF-throttled)
+    let ticking = false;
+    const updateTimeline = () => {
+      ticking = false;
       if (timelineRef.current && containerRef.current) {
         const rect = containerRef.current.getBoundingClientRect();
         const windowHeight = window.innerHeight;
-        // Start filling timeline when the top of container is 1/3 down the screen
-        const startScroll = windowHeight / 1.5; 
+        const startScroll = windowHeight / 1.5;
         const scrolled = startScroll - rect.top;
-        
-        // Progress reaches 100% when the bottom of container reaches the middle of the screen
         let progress = (scrolled / rect.height) * 100;
         progress = Math.max(0, Math.min(100, progress));
         timelineRef.current.style.height = `${progress}%`;
       }
     };
 
-    window.addEventListener("scroll", handleScroll);
-    handleScroll(); // Initial check
-    
+    const handleScroll = () => {
+      if (!ticking) {
+        ticking = true;
+        requestAnimationFrame(updateTimeline);
+      }
+    };
+
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    updateTimeline();
+
     // Intersection Observer for milestones fade + slide up
     const observer = new IntersectionObserver((entries) => {
-      entries.forEach(entry => {
+      entries.forEach((entry) => {
         if (entry.isIntersecting) {
           entry.target.classList.add("visible");
+          observer.unobserve(entry.target);
         }
       });
-    }, { threshold: 0.2 });
-    
+    }, { threshold: 0.15 });
+
     const elements = document.querySelectorAll(".milestone-card");
-    elements.forEach(el => observer.observe(el));
-
-    // Mouse tracking for glassmorphism hover glow effect (Linear/Vercel style)
-    const handleMouseMove = (e: MouseEvent) => {
-      const cards = document.querySelectorAll(".milestone-card");
-      cards.forEach((card) => {
-        const rect = (card as HTMLElement).getBoundingClientRect();
-        const x = e.clientX - rect.left;
-        const y = e.clientY - rect.top;
-        (card as HTMLElement).style.setProperty("--mouse-x", `${x}px`);
-        (card as HTMLElement).style.setProperty("--mouse-y", `${y}px`);
-      });
-    };
-    
-    window.addEventListener("mousemove", handleMouseMove);
-
-    // Refresh GSAP ScrollTrigger to ensure downstream pinned sections (like Work)
-    // recalculate their start positions based on this component's exact height.
-    const timeout = setTimeout(() => {
-      ScrollTrigger.refresh();
-    }, 100);
+    elements.forEach((el) => observer.observe(el));
 
     return () => {
       window.removeEventListener("scroll", handleScroll);
-      window.removeEventListener("mousemove", handleMouseMove);
       observer.disconnect();
-      clearTimeout(timeout);
     };
   }, []);
 
+  const handleCardMouseMove = (e: React.MouseEvent<HTMLDivElement>) => {
+    const rect = e.currentTarget.getBoundingClientRect();
+    e.currentTarget.style.setProperty("--mouse-x", `${e.clientX - rect.left}px`);
+    e.currentTarget.style.setProperty("--mouse-y", `${e.clientY - rect.top}px`);
+  };
+
   return (
-    <div className="career-section section-container" id="journey">
+    <div className="career-section" id="journey">
       <div className="career-container">
         <h2>
           Journey Through <span>Technology</span>
@@ -103,7 +94,7 @@ const Career = () => {
                 <div className="milestone-dot">
                   <div className="milestone-icon">{getIcon(exp.icon)}</div>
                 </div>
-                <div className="milestone-card">
+                <div className="milestone-card" onMouseMove={handleCardMouseMove}>
                   <div className="milestone-stage">{exp.stage}</div>
                   <h3 className="milestone-title">{exp.title}</h3>
                   <p className="milestone-desc">{exp.description}</p>
@@ -112,6 +103,79 @@ const Career = () => {
             ))}
           </div>
         </div>
+
+        {/* Training & Internship Experience */}
+        {config.internships && config.internships.length > 0 && (
+          <div className="certifications-block internships-block">
+            <h3 className="certifications-heading">
+              Training &amp; <span>Internship Experience</span>
+            </h3>
+            <div className="certifications-grid">
+              {config.internships.map((intern, idx) => (
+                <div className="cert-card internship-card" key={idx}>
+                  <div className="cert-card-top">
+                    <div className="cert-icon-badge">
+                      <LuBriefcase />
+                    </div>
+                    <div className="cert-meta">
+                      <span className="cert-issuer">{intern.company} · {intern.location}</span>
+                      <span className="cert-date">{intern.duration}</span>
+                    </div>
+                  </div>
+                  <h4 className="cert-title">{intern.title}</h4>
+                  <p className="cert-desc">{intern.description}</p>
+                  <ul className="intern-highlights">
+                    {intern.highlights.map((item, hIdx) => (
+                      <li key={hIdx}>{item}</li>
+                    ))}
+                  </ul>
+                  <div className="cert-footer">
+                    <div className="cert-tags">
+                      {intern.skills.map((skill, sIdx) => (
+                        <span className="cert-tag" key={sIdx}>{skill}</span>
+                      ))}
+                    </div>
+                    <span className="cert-code">Mentor: {intern.mentor} · Certified: {intern.certifiedDate}</span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
+
+        {/* Virtual Experience & Certifications */}
+        {config.certifications && config.certifications.length > 0 && (
+          <div className="certifications-block">
+            <h3 className="certifications-heading">
+              Virtual Experience &amp; <span>Certifications</span>
+            </h3>
+            <div className="certifications-grid">
+              {config.certifications.map((cert, idx) => (
+                <div className="cert-card" key={idx}>
+                  <div className="cert-card-top">
+                    <div className="cert-icon-badge">
+                      <LuAward />
+                    </div>
+                    <div className="cert-meta">
+                      <span className="cert-issuer">{cert.issuer}</span>
+                      <span className="cert-date">{cert.date}</span>
+                    </div>
+                  </div>
+                  <h4 className="cert-title">{cert.title}</h4>
+                  <p className="cert-desc">{cert.description}</p>
+                  <div className="cert-footer">
+                    <div className="cert-tags">
+                      {cert.skills.map((skill, sIdx) => (
+                        <span className="cert-tag" key={sIdx}>{skill}</span>
+                      ))}
+                    </div>
+                    <span className="cert-code">Verification: {cert.verification}</span>
+                  </div>
+                </div>
+              ))}
+            </div>
+          </div>
+        )}
       </div>
     </div>
   );

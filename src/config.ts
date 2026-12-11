@@ -45,6 +45,34 @@ export const config = {
             description: "My goal is to build innovative AI products, scalable SaaS platforms, and intelligent automation systems that create meaningful impact for businesses and people around the world."
         }
     ],
+    internships: [
+        {
+            title: "AI/ML Skill-Based Training (Internship)",
+            company: "Infolabz IT Services Pvt. Ltd.",
+            location: "Navrangpura, Ahmedabad, India",
+            duration: "15 June 2026 – 29 June 2026 (2 Weeks)",
+            mentor: "Ms. Twinkle Shah",
+            certifiedDate: "30/06/2026",
+            enrollmentNo: "246400316205",
+            description: "Successfully completed a 2-week Skill-Based Training program in Artificial Intelligence & Machine Learning (AI/ML) at Infolabz IT Services Pvt. Ltd. as a Diploma in Information Technology student from R.C. Technical Institute.",
+            highlights: [
+                "Completed industry-oriented AI/ML training under the guidance of Ms. Twinkle Shah.",
+                "Gained practical exposure across multiple technical areas through assigned hands-on tasks.",
+                "Recognized by Director Mr. Chintan Nagrecha for sincerity, enthusiasm, and dedication toward assigned work."
+            ],
+            skills: ["Artificial Intelligence", "Machine Learning", "Skill-Based Training", "2 Weeks"]
+        }
+    ],
+    certifications: [
+        {
+            title: "Deloitte — Technology Job Simulation",
+            issuer: "Forage Virtual Experience Program",
+            date: "August 2025",
+            description: "Completed practical simulation tasks in Coding and Software Development under Deloitte's technology track.",
+            skills: ["Coding", "Software Development"],
+            verification: "cPwmk9akpXNHhBrKf / XzFdu4a5iZdTXTTXe"
+        }
+    ],
     projects: [
         {
             id: 1,

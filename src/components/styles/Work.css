@@ -9,6 +9,9 @@
 }
 
 .work-section {
+  position: relative;
+  z-index: 2;
+  background-color: var(--backgroundColor);
   transition: 0s;
   height: 100vh;
   box-sizing: border-box;

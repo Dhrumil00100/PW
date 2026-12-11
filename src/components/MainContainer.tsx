@@ -19,16 +19,25 @@ const MainContainer = ({ children }: PropsWithChildren) => {
   const [isMobile] = useState<boolean>(window.innerWidth <= 768);
 
   useEffect(() => {
+    setSplitText();
+    let lastWidth = window.innerWidth;
+    let resizeTimer: number | undefined;
     const resizeHandler = () => {
-      setSplitText();
-      setIsDesktopView(window.innerWidth > 1024);
+      clearTimeout(resizeTimer);
+      resizeTimer = window.setTimeout(() => {
+        setIsDesktopView(window.innerWidth > 1024);
+        if (window.innerWidth !== lastWidth) {
+          lastWidth = window.innerWidth;
+          setSplitText();
+        }
+      }, 200);
     };
-    resizeHandler();
     window.addEventListener("resize", resizeHandler);
     return () => {
+      clearTimeout(resizeTimer);
       window.removeEventListener("resize", resizeHandler);
     };
-  }, [isDesktopView]);
+  }, []);
 
   return (
     <div className="container-main">

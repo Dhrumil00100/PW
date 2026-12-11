@@ -45,15 +45,35 @@ const Work = () => {
     });
 
     timeline.to(".work-flex", {
-      x: -translateX,
+      x: () => -translateX,
       ease: "none",
     });
 
-    // Refresh ScrollTrigger after layout settles
-    ScrollTrigger.refresh();
+    // Refresh ScrollTrigger after layout settles and if #journey height actually changes
+    const refreshTrigger = () => ScrollTrigger.refresh();
+    window.addEventListener("load", refreshTrigger);
+    const journeyEl = document.getElementById("journey");
+    let lastHeight = journeyEl?.offsetHeight ?? 0;
+    let resizeTimer: number | undefined;
+    const resizeObserver = new ResizeObserver((entries) => {
+      const newHeight = entries[0]?.contentRect.height ?? 0;
+      if (Math.abs(newHeight - lastHeight) < 2) return;
+      lastHeight = newHeight;
+      clearTimeout(resizeTimer);
+      resizeTimer = window.setTimeout(() => {
+        setTranslateX();
+        ScrollTrigger.refresh();
+      }, 250);
+    });
+    if (journeyEl) {
+      resizeObserver.observe(journeyEl);
+    }
 
     // Clean up
     return () => {
+      clearTimeout(resizeTimer);
+      window.removeEventListener("load", refreshTrigger);
+      resizeObserver.disconnect();
       timeline.kill();
       ScrollTrigger.getById("work")?.kill();
     };

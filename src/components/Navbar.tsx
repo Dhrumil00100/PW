@@ -25,12 +25,16 @@ const Navbar = () => {
     // Start paused
     lenis.stop();
 
+    // Keep GSAP ScrollTrigger synchronized with Lenis smooth scroll
+    lenis.on("scroll", ScrollTrigger.update);
+
     // Handle smooth scroll animation frame
+    let rafId = 0;
     function raf(time: number) {
       lenis?.raf(time);
-      requestAnimationFrame(raf);
+      rafId = requestAnimationFrame(raf);
     }
-    requestAnimationFrame(raf);
+    rafId = requestAnimationFrame(raf);
 
     // Handle navigation links
     let links = document.querySelectorAll(".header ul a");
@@ -55,11 +59,15 @@ const Navbar = () => {
     });
 
     // Handle resize
-    window.addEventListener("resize", () => {
+    const handleResize = () => {
       lenis?.resize();
-    });
+      ScrollTrigger.refresh();
+    };
+    window.addEventListener("resize", handleResize);
 
     return () => {
+      cancelAnimationFrame(rafId);
+      window.removeEventListener("resize", handleResize);
       lenis?.destroy();
     };
   }, []);

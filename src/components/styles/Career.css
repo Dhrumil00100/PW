@@ -4,15 +4,16 @@
   align-items: center;
   position: relative;
   width: 100%;
-  padding: 120px 0;
-  margin-bottom: 300px;
+  padding: 120px 0 80px;
+  margin-bottom: 40px;
 }
 
 .career-container {
   width: 100%;
   max-width: 1200px;
   margin: 0 auto;
-  padding: 0 20px;
+  padding: 0 24px;
+  box-sizing: border-box;
 }
 
 .career-section h2 {
@@ -280,5 +281,182 @@
   
   .roadmap-milestones {
     gap: 60px;
+  }
+}
+
+/* Virtual Experience & Certifications */
+.certifications-block {
+  margin-top: 64px;
+  width: 100%;
+}
+
+.internships-block {
+  margin-top: 90px;
+  margin-bottom: 0;
+}
+
+.certifications-heading {
+  font-size: 36px;
+  font-weight: 500;
+  text-align: center;
+  margin-bottom: 32px;
+  color: #ffffff;
+}
+
+.certifications-heading span {
+  font-family: "Geist", sans-serif;
+  font-weight: 300;
+  background: linear-gradient(0deg, #7f40ff, #ffffff);
+  background-clip: text;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.certifications-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 24px;
+  width: 100%;
+  max-width: 820px;
+  margin: 0 auto;
+}
+
+.cert-card {
+  padding: 28px 32px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.025);
+  border: 1px solid rgba(170, 66, 255, 0.22);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  box-shadow: 0 10px 30px -10px rgba(0, 0, 0, 0.5);
+  transition: border-color 0.3s ease, box-shadow 0.3s ease, transform 0.3s ease;
+}
+
+.cert-card:hover {
+  border-color: rgba(170, 66, 255, 0.5);
+  box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.6), 0 0 28px rgba(170, 66, 255, 0.12);
+  transform: translateY(-2px);
+}
+
+.cert-card-top {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-bottom: 14px;
+}
+
+.cert-icon-badge {
+  width: 42px;
+  height: 42px;
+  border-radius: 12px;
+  background: rgba(170, 66, 255, 0.14);
+  border: 1px solid rgba(170, 66, 255, 0.35);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #c084fc;
+  font-size: 20px;
+  flex-shrink: 0;
+}
+
+.cert-meta {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.cert-issuer {
+  font-size: 13px;
+  font-weight: 500;
+  letter-spacing: 0.6px;
+  text-transform: uppercase;
+  color: #c084fc;
+}
+
+.cert-date {
+  font-size: 13px;
+  color: #9ca3af;
+}
+
+.cert-title {
+  font-size: 22px;
+  font-weight: 600;
+  color: #ffffff;
+  margin-bottom: 10px;
+  line-height: 1.25;
+}
+
+.cert-desc {
+  font-size: 15px;
+  line-height: 1.55;
+  color: #b0b0b0;
+  margin-bottom: 18px;
+}
+
+.internship-card {
+  border-color: rgba(170, 66, 255, 0.34);
+  background: rgba(170, 66, 255, 0.04);
+}
+
+.intern-highlights {
+  margin: 0 0 18px 0;
+  padding-left: 18px;
+  color: #d1d5db;
+  font-size: 14px;
+  line-height: 1.55;
+}
+
+.intern-highlights li {
+  margin-bottom: 6px;
+}
+
+.cert-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  padding-top: 14px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.cert-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.cert-tag {
+  font-size: 12px;
+  font-weight: 500;
+  color: #e9d5ff;
+  background: rgba(124, 58, 237, 0.22);
+  border: 1px solid rgba(167, 139, 250, 0.28);
+  padding: 4px 10px;
+  border-radius: 999px;
+}
+
+.cert-code {
+  font-size: 12px;
+  color: #9ca3af;
+  font-family: monospace;
+}
+
+@media (max-width: 600px) {
+  .certifications-block {
+    margin-top: 64px;
+  }
+
+  .certifications-heading {
+    font-size: 28px;
+    margin-bottom: 24px;
+  }
+
+  .cert-card {
+    padding: 22px;
+  }
+
+  .cert-title {
+    font-size: 19px;
   }
 }
