@@ -4,7 +4,6 @@ const path = require('path');
 
 const projectRoot = path.resolve(__dirname, '..');
 const htmlPath = path.join(projectRoot, 'public', 'resume.html');
-const pdfPublic = path.join(projectRoot, 'public', 'resume.pdf');
 const pdfRoot = path.join(projectRoot, 'Dhrumil_Solanki_CV.pdf');
 
 // Candidate browser executable paths on Windows
@@ -26,14 +25,10 @@ console.log(`Using browser: ${browserExe}`);
 console.log(`Input HTML: ${htmlPath}`);
 
 try {
-  const cmd = `"${browserExe}" --headless=new --disable-gpu --no-pdf-header-footer --print-to-pdf="${pdfPublic}" "${htmlPath}"`;
+  const cmd = `"${browserExe}" --headless=new --disable-gpu --no-pdf-header-footer --print-to-pdf="${pdfRoot}" "${htmlPath}"`;
   execSync(cmd, { stdio: 'inherit' });
 
-  // Copy to root workspace as Dhrumil_Solanki_CV.pdf
-  fs.copyFileSync(pdfPublic, pdfRoot);
-
-  console.log('✅ Generated CV PDFs successfully:');
-  console.log(`   - ${pdfPublic} (for website /resume.pdf download)`);
+  console.log('✅ Generated CV PDF successfully:');
   console.log(`   - ${pdfRoot} (for direct sharing with HR)`);
 } catch (err) {
   console.error('Error generating PDF:', err.message);

@@ -29,7 +29,13 @@ const MyWorks = () => {
     { id: "Other", label: "IoT & Other" }
   ];
 
-  const featuredTitles = ["BOIP", "CHRONA", "KULT SALON", "VoteChain"];
+  const featuredTitles = [
+    "BOIP",
+    "KULT SALON",
+    "Habit & Hydration Tracker",
+    "SleepShield",
+    "Portfolio Website",
+  ];
 
   // Category mapping function matching logic
   const matchesFilter = (projectCategory: string, filter: string): boolean => {
@@ -494,6 +500,101 @@ const MyWorks = () => {
                     <div className="tech-stack-details">
                       <div><strong>Tech Stack:</strong> HTML5 · CSS3 · JavaScript · Bootstrap 5</div>
                       <div><strong>Focus:</strong> Brand Identity, Responsive UI/UX, Conversion Pathways</div>
+                    </div>
+                  </div>
+                </>
+              ) : selectedProject.title === "Portfolio Website" ? (
+                <>
+                  <div className="modal-section">
+                    <h4>Overview</h4>
+                    <p>
+                      A modern, interactive <strong>3D Developer Portfolio Website</strong> built with <strong>React, TypeScript, Three.js / React Three Fiber</strong>, and <strong>GSAP</strong> to present projects, technical skills, and journey in an engaging WebGL experience.
+                    </p>
+                  </div>
+
+                  <div className="modal-grid-two">
+                    <div className="modal-section">
+                      <h4>What I Built</h4>
+                      <ul className="modal-list">
+                        <li><strong>3D WebGL Scene:</strong> Interactive character &amp; lighting via Three.js &amp; R3F</li>
+                        <li><strong>Scroll Animations:</strong> Smooth Lenis scrolling &amp; GSAP ScrollTrigger timelines</li>
+                        <li><strong>Project Showcase:</strong> Filterable works page &amp; detailed project modals</li>
+                        <li><strong>SEO &amp; Performance:</strong> Canonical redirects, JSON-LD structured data &amp; Vite build</li>
+                      </ul>
+                    </div>
+                    <div className="modal-section">
+                      <h4>Tech Stack</h4>
+                      <div className="tech-stack-details">
+                        <div><strong>Frontend:</strong> React 18, TypeScript, React Router</div>
+                        <div><strong>3D &amp; Motion:</strong> Three.js, React Three Fiber, Drei, GSAP, Lenis</div>
+                        <div><strong>Build &amp; Hosting:</strong> Vite, Vercel Analytics</div>
+                      </div>
+                    </div>
+                  </div>
+                </>
+              ) : selectedProject.title === "Habit & Hydration Tracker" ? (
+                <>
+                  <div className="modal-section">
+                    <h4>Overview</h4>
+                    <p>
+                      A <strong>mobile-first web application</strong> designed to help users build consistent daily habits, log water intake, and stay motivated alongside accountability partners — delivering a sleek, native-app feel right in the browser.
+                    </p>
+                  </div>
+
+                  <div className="modal-grid-two">
+                    <div className="modal-section">
+                      <h4>Key Features</h4>
+                      <ul className="modal-list">
+                        <li><strong>Interactive Onboarding:</strong> Custom profile, avatar colors, habit categories &amp; daily hydration goals</li>
+                        <li><strong>Hydration &amp; Habit Dashboard:</strong> Daily toggle, incremental water cup tracker &amp; completion confetti</li>
+                        <li><strong>Accountability Partner:</strong> Track partner streaks, send cheers/nudges &amp; view alerts</li>
+                        <li><strong>Insights &amp; Analytics:</strong> Habit adherence charts via <strong>Recharts</strong> &amp; current/longest streak tracking</li>
+                        <li><strong>Local Persistence:</strong> Global React Context synced to LocalStorage with historical log seeding</li>
+                      </ul>
+                    </div>
+                    <div className="modal-section">
+                      <h4>Architecture &amp; Stack</h4>
+                      <div className="tech-stack-details">
+                        <div><strong>Framework:</strong> React 18, TypeScript, Vite, React Router v7</div>
+                        <div><strong>Styling &amp; UI:</strong> Tailwind CSS v4, Radix UI, Lucide React, Sonner</div>
+                        <div><strong>Motion &amp; Charts:</strong> Framer Motion (Motion), Recharts</div>
+                        <div><strong>Layout:</strong> Fixed mobile-first shell (max-w-430px) with bottom navigation</div>
+                      </div>
+                    </div>
+                  </div>
+                </>
+              ) : selectedProject.title === "SleepShield" ? (
+                <>
+                  <div className="modal-section">
+                    <h4>Overview</h4>
+                    <p>
+                      <strong>SleepShield</strong> is an AI-powered web application that predicts sleep disorder risk (<strong>None, Insomnia, or Sleep Apnea</strong>) from lifestyle and health metrics using a trained machine learning model served via Flask.
+                    </p>
+                  </div>
+
+                  <div className="modal-section">
+                    <h4>Model Performance &amp; Workflow</h4>
+                    <p className="highlight-box">
+                      Random Forest Classifier (200 trees, balanced class weights) trained on 374 sleep &amp; lifestyle records — achieving <strong>93.3% accuracy</strong> and <strong>0.89 Macro F1</strong> on the held-out test set.
+                    </p>
+                  </div>
+
+                  <div className="modal-grid-two">
+                    <div className="modal-section">
+                      <h4>ML Pipeline &amp; Features</h4>
+                      <ul className="modal-list">
+                        <li><strong>Data Preprocessing:</strong> Split blood pressure into systolic/diastolic, grouped rare occupations, scaled numeric &amp; one-hot encoded categorical features</li>
+                        <li><strong>Real-Time Inference:</strong> Flask <code>/predict</code> endpoint returns predicted class, per-class probabilities, and rule-based lifestyle insights</li>
+                        <li><strong>Retrainable Pipeline:</strong> Modular <code>train_model.py</code> regenerates serialized model artifacts and metrics</li>
+                      </ul>
+                    </div>
+                    <div className="modal-section">
+                      <h4>Tech Stack &amp; Scope</h4>
+                      <div className="tech-stack-details">
+                        <div><strong>ML &amp; Data:</strong> Python, scikit-learn (RandomForestClassifier), Pandas</div>
+                        <div><strong>Backend &amp; UI:</strong> Flask, HTML5, CSS3, Vanilla JavaScript</div>
+                        <div><strong>Note:</strong> Built as an educational screening tool (not a clinical diagnostic device)</div>
+                      </div>
                     </div>
                   </div>
                 </>

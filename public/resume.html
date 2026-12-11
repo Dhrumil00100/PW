@@ -6,7 +6,7 @@
   <style>
     @page {
       size: A4;
-      margin: 12mm 15mm;
+      margin: 10mm 14mm;
     }
 
     * {
@@ -19,8 +19,8 @@
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
       color: #1e293b;
       background: #ffffff;
-      line-height: 1.44;
-      font-size: 9.4pt;
+      line-height: 1.38;
+      font-size: 9pt;
       -webkit-font-smoothing: antialiased;
     }
 
@@ -36,7 +36,7 @@
 
     .page {
       width: 100%;
-      min-height: 270mm;
+      min-height: 274mm;
       display: flex;
       flex-direction: column;
       justify-content: space-between;
@@ -48,25 +48,25 @@
 
     /* HEADER */
     .header {
-      border-bottom: 2.5px solid #7c3aed;
-      padding-bottom: 10px;
-      margin-bottom: 13px;
+      border-bottom: 2.2px solid #7c3aed;
+      padding-bottom: 7px;
+      margin-bottom: 9px;
       display: flex;
       justify-content: space-between;
       align-items: flex-end;
     }
 
     .header-left h1 {
-      font-size: 23pt;
+      font-size: 21.5pt;
       font-weight: 800;
       color: #0f172a;
       letter-spacing: -0.4px;
-      line-height: 1.1;
-      margin-bottom: 4px;
+      line-height: 1.08;
+      margin-bottom: 3px;
     }
 
     .header-left .subtitle {
-      font-size: 10pt;
+      font-size: 9.6pt;
       font-weight: 700;
       color: #7c3aed;
       letter-spacing: 0.5px;
@@ -75,9 +75,9 @@
 
     .contact-info {
       text-align: right;
-      font-size: 8.6pt;
+      font-size: 8.3pt;
       color: #475569;
-      line-height: 1.58;
+      line-height: 1.48;
     }
 
     .contact-info .item {
@@ -96,18 +96,18 @@
 
     /* SECTION STYLES */
     .section {
-      margin-bottom: 13px;
+      margin-bottom: 9px;
     }
 
     .section-title {
-      font-size: 10pt;
+      font-size: 9.6pt;
       font-weight: 700;
       color: #0f172a;
       text-transform: uppercase;
-      letter-spacing: 0.8px;
+      letter-spacing: 0.7px;
       border-bottom: 1px solid #e2e8f0;
-      padding-bottom: 3px;
-      margin-bottom: 7px;
+      padding-bottom: 2px;
+      margin-bottom: 5px;
       display: flex;
       align-items: center;
       gap: 6px;
@@ -116,8 +116,8 @@
     .section-title::before {
       content: "";
       display: inline-block;
-      width: 4px;
-      height: 10pt;
+      width: 3.5px;
+      height: 9.5pt;
       background: #7c3aed;
       border-radius: 2px;
     }
@@ -125,36 +125,36 @@
     /* SUMMARY */
     .summary-text {
       color: #334155;
-      font-size: 9.1pt;
-      line-height: 1.5;
+      font-size: 8.8pt;
+      line-height: 1.42;
     }
 
     /* EDUCATION */
     .timeline-item {
-      margin-bottom: 4px;
+      margin-bottom: 2px;
     }
 
     .timeline-header {
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      margin-bottom: 2px;
+      margin-bottom: 1.5px;
     }
 
     .timeline-title {
-      font-size: 9.8pt;
+      font-size: 9.4pt;
       font-weight: 700;
       color: #0f172a;
     }
 
     .timeline-org {
-      font-size: 9pt;
+      font-size: 8.8pt;
       font-weight: 600;
       color: #475569;
     }
 
     .timeline-date {
-      font-size: 8.4pt;
+      font-size: 8.2pt;
       color: #64748b;
       font-weight: 600;
       white-space: nowrap;
@@ -162,38 +162,38 @@
 
     .timeline-desc {
       color: #334155;
-      font-size: 8.8pt;
-      line-height: 1.45;
+      font-size: 8.5pt;
+      line-height: 1.38;
     }
 
     /* SKILLS */
     .skills-grid {
       display: flex;
       flex-direction: column;
-      gap: 4.5px;
-      font-size: 8.9pt;
+      gap: 3px;
+      font-size: 8.6pt;
     }
 
     .skill-row {
       display: grid;
-      grid-template-columns: 145px 1fr;
+      grid-template-columns: 138px 1fr;
       align-items: baseline;
     }
 
     .skill-cat {
       font-weight: 700;
       color: #0f172a;
-      font-size: 8.9pt;
+      font-size: 8.6pt;
     }
 
     .skill-items {
       color: #334155;
-      line-height: 1.42;
+      line-height: 1.36;
     }
 
     /* PROJECTS */
     .project-item {
-      margin-bottom: 10px;
+      margin-bottom: 7px;
       break-inside: avoid;
     }
 
@@ -201,43 +201,43 @@
       display: flex;
       justify-content: space-between;
       align-items: baseline;
-      margin-bottom: 2px;
+      margin-bottom: 1.5px;
     }
 
     .project-title-group {
       display: flex;
       align-items: baseline;
-      gap: 7px;
+      gap: 6px;
       flex-wrap: wrap;
     }
 
     .project-title {
-      font-size: 9.8pt;
+      font-size: 9.3pt;
       font-weight: 700;
       color: #0f172a;
     }
 
     .project-tag {
-      font-size: 7.6pt;
+      font-size: 7.3pt;
       font-weight: 600;
       color: #6d28d9;
       background: #ede9fe;
-      padding: 1px 6.5px;
+      padding: 0.5px 6px;
       border-radius: 999px;
     }
 
     .project-date {
-      font-size: 8.3pt;
+      font-size: 8pt;
       color: #64748b;
       font-weight: 600;
       white-space: nowrap;
     }
 
     .project-tech {
-      font-size: 8.3pt;
+      font-size: 8pt;
       color: #64748b;
       font-weight: 500;
-      margin-bottom: 3px;
+      margin-bottom: 2px;
     }
 
     .project-tech strong {
@@ -247,37 +247,37 @@
 
     .project-bullets {
       list-style-type: disc;
-      padding-left: 16px;
+      padding-left: 15px;
       color: #334155;
-      font-size: 8.8pt;
+      font-size: 8.4pt;
     }
 
     .project-bullets li {
-      margin-bottom: 2.5px;
-      line-height: 1.42;
+      margin-bottom: 1.5px;
+      line-height: 1.35;
     }
 
     /* STRENGTHS */
     .plain-bullets {
       list-style-type: disc;
-      padding-left: 16px;
+      padding-left: 15px;
       color: #334155;
-      font-size: 8.8pt;
+      font-size: 8.5pt;
     }
 
     .plain-bullets li {
-      margin-bottom: 3px;
-      line-height: 1.42;
+      margin-bottom: 2px;
+      line-height: 1.36;
     }
 
     /* FOOTER */
     .cv-footer {
       border-top: 1px solid #e2e8f0;
-      padding-top: 6px;
-      margin-top: 8px;
+      padding-top: 4px;
+      margin-top: 4px;
       display: flex;
       justify-content: space-between;
-      font-size: 7.8pt;
+      font-size: 7.6pt;
       color: #94a3b8;
     }
   </style>
@@ -316,7 +316,7 @@
       <section class="section">
         <h2 class="section-title">Career Objective</h2>
         <p class="summary-text">
-          Final-year <strong>Diploma in Information Technology</strong> student at <strong>R.C. Technical Institute</strong> seeking an <strong>Internship / Entry-Level Developer</strong> opportunity in Full-Stack Web Development or AI/ML. Strong foundation in programming, databases, and modern web frameworks (<strong>Python, React, Next.js, FastAPI, Node.js</strong>). Eager to contribute to real-world engineering teams, learn best practices from mentors, and grow through hands-on product development.
+          Final-year <strong>Diploma in Information Technology</strong> student at <strong>R.C. Technical Institute</strong> seeking an <strong>Internship / Entry-Level Developer</strong> opportunity in Full-Stack Web Development or AI/ML. Strong foundation in programming, databases, and modern web frameworks (<strong>Python, React, TypeScript, Next.js, FastAPI, Flask</strong>). Eager to contribute to real-world engineering teams, learn best practices from mentors, and grow through hands-on product development.
         </p>
       </section>
 
@@ -347,19 +347,15 @@
           </div>
           <div class="skill-row">
             <div class="skill-cat">Frontend:</div>
-            <div class="skill-items">React.js, Next.js, Tailwind CSS, Bootstrap 5, Responsive Web Design</div>
+            <div class="skill-items">React.js, Next.js, Tailwind CSS, Bootstrap 5, Framer Motion, Recharts, GSAP, Three.js</div>
           </div>
           <div class="skill-row">
-            <div class="skill-cat">Backend &amp; APIs:</div>
-            <div class="skill-items">FastAPI, Node.js, Express.js, REST APIs</div>
+            <div class="skill-cat">Backend &amp; Databases:</div>
+            <div class="skill-items">FastAPI, Flask, Node.js, PostgreSQL (pgvector), Neo4j, Redis</div>
           </div>
           <div class="skill-row">
-            <div class="skill-cat">Databases:</div>
-            <div class="skill-items">PostgreSQL, MongoDB, Neo4j (Graph DB), Redis</div>
-          </div>
-          <div class="skill-row">
-            <div class="skill-cat">AI &amp; Developer Tools:</div>
-            <div class="skill-items">OpenAI API, LLM Basics, Vector Search (pgvector), Git, GitHub, Docker, VS Code</div>
+            <div class="skill-cat">AI/ML &amp; Tools:</div>
+            <div class="skill-items">scikit-learn, Pandas, Random Forest, LLM Basics, Git, GitHub, Docker, Vite, VS Code</div>
           </div>
         </div>
       </section>
@@ -368,51 +364,82 @@
       <section class="section">
         <h2 class="section-title">Academic &amp; Personal Projects</h2>
 
-        <!-- BOIP -->
+        <!-- 1. BOIP -->
         <div class="project-item">
           <div class="project-header">
             <div class="project-title-group">
-              <span class="project-title">BOIP — Business Workspace &amp; AI Assistant</span>
+              <span class="project-title">BOIP — Business Workspace &amp; AI Platform</span>
               <span class="project-tag">Full-Stack / AI</span>
             </div>
             <span class="project-date">2026</span>
           </div>
-          <div class="project-tech"><strong>Tech Stack:</strong> Next.js, FastAPI, PostgreSQL, pgvector, Neo4j, Docker &nbsp;|&nbsp; <a href="https://github.com/Dhrumil00100/BOIP" target="_blank">github.com/Dhrumil00100/BOIP</a></div>
+          <div class="project-tech"><strong>Tech Stack:</strong> Next.js, FastAPI, PostgreSQL, pgvector, Neo4j, Redis, Docker &nbsp;|&nbsp; <a href="https://github.com/Dhrumil00100/BOIP" target="_blank">github.com/Dhrumil00100/BOIP</a></div>
           <ul class="project-bullets">
-            <li>Built a web application to organize business documents and workflows in a single workspace using <strong>Next.js</strong> and <strong>FastAPI</strong>.</li>
-            <li>Implemented semantic document search with <strong>PostgreSQL (pgvector)</strong> and containerized the local development stack using <strong>Docker</strong>.</li>
+            <li>Built a unified business workspace to organize documents, data sources, and workflows using <strong>Next.js</strong> and <strong>FastAPI</strong>.</li>
+            <li>Implemented semantic document search with <strong>PostgreSQL (pgvector)</strong> and containerized the local multi-service stack using <strong>Docker</strong>.</li>
           </ul>
         </div>
 
-        <!-- CHRONA -->
+        <!-- 2. KULT SALON -->
         <div class="project-item">
           <div class="project-header">
             <div class="project-title-group">
-              <span class="project-title">CHRONA — Personal Knowledge Tracker</span>
-              <span class="project-tag">React / AI</span>
+              <span class="project-title">KULT SALON — Luxury Brand &amp; Booking Website</span>
+              <span class="project-tag">Web Design / Frontend</span>
             </div>
             <span class="project-date">2026</span>
           </div>
-          <div class="project-tech"><strong>Tech Stack:</strong> React, Python, FastAPI, Neo4j, Tailwind CSS, OpenAI API &nbsp;|&nbsp; <a href="https://github.com/Dhrumil00100/CHRONA" target="_blank">github.com/Dhrumil00100/CHRONA</a></div>
+          <div class="project-tech"><strong>Tech Stack:</strong> HTML5, CSS3, JavaScript, Bootstrap 5, Responsive UI/UX</div>
           <ul class="project-bullets">
-            <li>Developed a personal context app that connects notes, events, and documents using a <strong>Neo4j</strong> graph database and <strong>FastAPI</strong> backend.</li>
-            <li>Integrated <strong>OpenAI API</strong> for natural-language search and built a responsive user interface with <strong>React</strong> and <strong>Tailwind CSS</strong>.</li>
+            <li>Designed and developed a responsive multi-section salon website featuring service discovery, stylist showcase, gallery, and booking flow.</li>
+            <li>Focused on clean visual hierarchy, mobile-first layout across screen sizes, and smooth interactive hover states.</li>
           </ul>
         </div>
 
-        <!-- PORTFOLIO -->
+        <!-- 3. Habit & Hydration Tracker -->
         <div class="project-item">
           <div class="project-header">
             <div class="project-title-group">
-              <span class="project-title">Interactive Developer Portfolio Website</span>
-              <span class="project-tag">Frontend / Web</span>
+              <span class="project-title">Habit &amp; Hydration Tracker — Mobile-First Web App</span>
+              <span class="project-tag">React / TypeScript</span>
             </div>
             <span class="project-date">2026</span>
           </div>
-          <div class="project-tech"><strong>Tech Stack:</strong> React, TypeScript, Vite, GSAP, Three.js, CSS &nbsp;|&nbsp; <a href="https://github.com/Dhrumil00100/PW" target="_blank">github.com/Dhrumil00100/PW</a></div>
+          <div class="project-tech"><strong>Tech Stack:</strong> React 18, TypeScript, Vite, Tailwind CSS v4, Framer Motion, Recharts, Radix UI</div>
           <ul class="project-bullets">
-            <li>Designed and deployed a responsive personal portfolio website (<a href="https://dhrumilsolanki.is-a.dev/" target="_blank">dhrumilsolanki.is-a.dev</a>) using <strong>React</strong> and <strong>TypeScript</strong>.</li>
-            <li>Implemented smooth scroll animations with <strong>GSAP</strong>, interactive 3D visuals, and SEO metadata for clean cross-device performance.</li>
+            <li>Developed a mobile-first habit and water intake app with interactive onboarding, daily toggles, streak counters, and accountability partner cheers.</li>
+            <li>Visualized habit adherence and hydration trends using <strong>Recharts</strong> with persistent <strong>LocalStorage</strong> state management.</li>
+          </ul>
+        </div>
+
+        <!-- 4. SleepShield -->
+        <div class="project-item">
+          <div class="project-header">
+            <div class="project-title-group">
+              <span class="project-title">SleepShield — Smart Sleep Disorder Forecasting Platform</span>
+              <span class="project-tag">AI / Machine Learning</span>
+            </div>
+            <span class="project-date">2026</span>
+          </div>
+          <div class="project-tech"><strong>Tech Stack:</strong> Python, scikit-learn (Random Forest), Flask, Pandas, HTML5, CSS3, JavaScript</div>
+          <ul class="project-bullets">
+            <li>Trained a Random Forest classifier on 374 sleep &amp; lifestyle records (<strong>93.3% accuracy, 0.89 Macro F1</strong>) to screen for None, Insomnia, or Sleep Apnea.</li>
+            <li>Built a <strong>Flask</strong> web app and <code>/predict</code> API returning predicted risk, per-class probabilities, and rule-based lifestyle insights.</li>
+          </ul>
+        </div>
+
+        <!-- 5. Portfolio Website -->
+        <div class="project-item">
+          <div class="project-header">
+            <div class="project-title-group">
+              <span class="project-title">Interactive 3D Developer Portfolio Website</span>
+              <span class="project-tag">React / 3D Web</span>
+            </div>
+            <span class="project-date">2026</span>
+          </div>
+          <div class="project-tech"><strong>Tech Stack:</strong> React, TypeScript, Vite, Three.js, GSAP, CSS &nbsp;|&nbsp; <a href="https://github.com/Dhrumil00100/PW" target="_blank">github.com/Dhrumil00100/PW</a></div>
+          <ul class="project-bullets">
+            <li>Built and deployed my personal portfolio (<a href="https://dhrumilsolanki.is-a.dev/" target="_blank">dhrumilsolanki.is-a.dev</a>) with <strong>Three.js</strong> 3D visuals, <strong>GSAP</strong> scroll animations, and project detail modals.</li>
           </ul>
         </div>
       </section>
@@ -421,9 +448,8 @@
       <section class="section">
         <h2 class="section-title">Key Strengths &amp; Availability</h2>
         <ul class="plain-bullets">
-          <li><strong>Hands-On Learner (2026 – Present):</strong> Actively building full-stack and AI projects to bridge college coursework with practical software development.</li>
-          <li><strong>Core Strengths:</strong> Clean coding habits, debugging &amp; problem-solving mindset, Git/GitHub collaboration, and quick adaptability to new tools.</li>
-          <li><strong>Availability:</strong> Available for on-site, hybrid, or remote internships in Ahmedabad or remotely.</li>
+          <li><strong>Hands-On Learner (2026 – Present):</strong> Bridging Diploma IT coursework with practical full-stack and machine learning projects.</li>
+          <li><strong>Core Strengths &amp; Availability:</strong> Clean coding habits, debugging mindset, Git/GitHub workflow — available for on-site, hybrid, or remote internships.</li>
         </ul>
       </section>
     </div>

@@ -59,17 +59,6 @@ export const config = {
         },
         {
             id: 2,
-            title: "CHRONA",
-            subtitle: "Personal Intelligence Platform",
-            positioning: "Your life. Understood.",
-            category: "AI / Personal Intelligence / SaaS",
-            technologies: "Python, FastAPI, Neo4j, React, Tailwind, OpenAI",
-            image: "/images/chrona.png",
-            github: "https://github.com/Dhrumil00100/CHRONA",
-            description: "CHRONA connects your documents, events, people, assets, and activities into a unified personal context. It transforms fragmented information into structured memory and relationships, creating the foundation for AI-powered personal intelligence."
-        },
-        {
-            id: 3,
             title: "KULT SALON",
             subtitle: "Luxury Salon Website — Design & Development",
             positioning: "A bold digital experience built to turn a traditional salon brand into a modern, premium destination online.",
@@ -80,7 +69,51 @@ export const config = {
             description: "KULT Salon is a luxury-focused salon website concept designed around brand identity, customer experience, and conversion. Built to turn a traditional salon brand into a modern, premium destination online with bold visual direction, intuitive service discovery, and a seamless booking journey."
         },
         {
+            id: 3,
+            title: "Habit & Hydration Tracker",
+            subtitle: "Mobile-First Habit & Accountability Web App",
+            positioning: "A native-feeling mobile web app to build daily habits, track hydration, and stay consistent with accountability partners.",
+            category: "Full Stack / Frontend Web App",
+            technologies: "React 18, TypeScript, Vite, Tailwind CSS v4, Framer Motion, Recharts, Radix UI",
+            image: "/images/habit_tracker.png",
+            github: "https://github.com/Dhrumil00100",
+            description: "A mobile-first habit and water intake tracking web application featuring interactive onboarding, daily habit toggles, incremental hydration logging, accountability partner streaks and cheers, Recharts analytics dashboards, and persistent LocalStorage state."
+        },
+        {
             id: 4,
+            title: "SleepShield",
+            subtitle: "Smart Sleep Disorder Forecasting Platform",
+            positioning: "AI-powered web app predicting sleep disorder risk (None, Insomnia, Sleep Apnea) from lifestyle & health metrics.",
+            category: "AI / ML / Web App",
+            technologies: "Python, scikit-learn, Random Forest, Flask, Pandas, HTML5, CSS3, JavaScript",
+            image: "/images/sleepshield.png",
+            github: "https://github.com/Dhrumil00100",
+            description: "An AI-powered sleep health screening web application using a Random Forest classifier trained on 374 lifestyle and clinical records (93.3% accuracy, 0.89 Macro F1). Evaluates inputs like sleep duration, stress, BMI, blood pressure, and daily steps via a Flask API to output class probabilities and actionable lifestyle insights."
+        },
+        {
+            id: 5,
+            title: "Portfolio Website",
+            subtitle: "Interactive 3D Developer Portfolio",
+            positioning: "A smooth, WebGL-powered personal portfolio showcasing projects, skills, and engineering journey.",
+            category: "Full Stack / 3D Web",
+            technologies: "React, TypeScript, Three.js, GSAP, Vite, CSS",
+            image: "/images/portfolio.png",
+            github: "https://github.com/Dhrumil00100/PW",
+            description: "A modern, animated personal portfolio website built with React, TypeScript, Three.js, and GSAP. Features interactive 3D scenes, smooth scrolling, responsive dark-theme UI, SEO structured data, and dedicated project detail views."
+        },
+        {
+            id: 6,
+            title: "CHRONA",
+            subtitle: "Personal Intelligence Platform",
+            positioning: "Your life. Understood.",
+            category: "AI / Personal Intelligence / SaaS",
+            technologies: "Python, FastAPI, Neo4j, React, Tailwind, OpenAI",
+            image: "/images/chrona.png",
+            github: "https://github.com/Dhrumil00100/CHRONA",
+            description: "CHRONA connects your documents, events, people, assets, and activities into a unified personal context. It transforms fragmented information into structured memory and relationships, creating the foundation for AI-powered personal intelligence."
+        },
+        {
+            id: 7,
             title: "VoteChain",
             category: "Blockchain",
             technologies: "Solidity, Web3.js, React, Ethereum, IPFS, MetaMask, Node.js",
@@ -89,7 +122,7 @@ export const config = {
             description: "A decentralized election system built on blockchain technology ensuring transparent, tamper-proof, and verifiable voting. Features smart contracts for vote integrity and real-time result tracking."
         },
         {
-            id: 5,
+            id: 8,
             title: "EIE - Earthquake Impact Estimator",
             category: "IoT / Hardware",
             technologies: "Arduino, C++, IoT Sensors, Python, ML, React",
@@ -98,22 +131,13 @@ export const config = {
             description: "A practical circuit-based IoT system utilizing Arduino to predict earthquakes before they strike. Integrates hardware sensors for real-time seismic detection and impact estimation."
         },
         {
-            id: 6,
+            id: 9,
             title: "Floodhub",
             category: "AI / ML",
             technologies: "Python, TensorFlow, Pandas, React, FastAPI, GIS",
             image: "/images/floodhub.png",
             github: "https://github.com/Dhrumil00100",
             description: "A flood prediction model specifically designed for Bangladesh's river systems. Analyzes weather patterns, water levels, and historical data to provide accurate flood forecasts and alerts."
-        },
-        {
-            id: 7,
-            title: "Portfolio Website",
-            category: "Full Stack",
-            technologies: "React, TypeScript, GSAP, Vite, CSS",
-            image: "/images/portfolio.png",
-            github: "https://github.com/Dhrumil00100/PW",
-            description: "A modern, animated personal portfolio website built with React and TypeScript. Features smooth GSAP animations, responsive design, dark theme, and showcases projects, skills, and experience."
         }
     ],
     contact: {
@@ -121,8 +145,7 @@ export const config = {
         phone: "+91 99099 41547",
         location: "Ahmedabad, Gujarat, India",
         github: "https://github.com/Dhrumil00100",
-        linkedin: "https://www.linkedin.com/in/dhrumilsolanki-dev",
-        resume: "/resume.pdf"
+        linkedin: "https://www.linkedin.com/in/dhrumilsolanki-dev"
     },
     skills: {
         develop: {
